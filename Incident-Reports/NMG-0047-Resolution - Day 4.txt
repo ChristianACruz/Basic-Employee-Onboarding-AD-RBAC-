@@ -1,0 +1,20 @@
+Day 4
+
+- Ticket number: NMG-0047
+- Affected user: Jane Cooper (jcooper@NMG.com)
+- Issue Reported: Unable to access HR shared resources. Desktop policies and mapped drives differ from teammates.
+- Root cause: Jane Cooper was unable to access HR shared resources and different drives appeared because she was put under wrong OU and Group. She should have been a part of the HR OU and a member of the HR-Users group. Since she was under Operations. She only had access to Operations resources as well as Operations drives.
+- Fix applied: I moved Jane Cooper from Operations OU to HR OU. I removed her as an Operations member and added her as an HR member now giving her the accesses needed for her proper role.
+- Verification: I checked under Operations OU and the members under Operations to verify that she is no longer under that role and in that OU. Confirmed she is currently under the HR OU. and checked the HR-Users and verified that she is a member of HR-Users along with her HR teammates.
+- Date resolved: 11/23/26
+
+
+- Searched for Jane Cooper's account (jcooper)
+	- Jane Cooper - User - Operations Coordinator - Operations
+	- Ticket NMG-0047 states that Jane Cooper joined NorthStar on Monday as an "HR Payroll Specialist" she is currently under 'Operations' as an Operations Coordinator.
+	- Jane Cooper is currently in the 'Operations' OU. She should be in the 'HR' OU
+	- I checked Jane's account to see what groups she is currently a member of. She is currently under Domain Users(general) and Operations-Users(group).
+	- She is not a member of HR-Users
+	- Jane Cooper is currently a member of 'Operations'. She should be a member of 'HR'.
+
+This explains why she is having problems accessing her computer as well as seeing a different landscape in comparison to her team. The accesses given to her are not lined up with what she should have.
