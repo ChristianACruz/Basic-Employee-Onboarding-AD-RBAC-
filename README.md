@@ -26,6 +26,6 @@ I began by creating a new Windows Server through Oracle VirtualBox. Within that 
 
 ## Key Accomplishments
 * Built NMG.com domain from scratch
-* Created OUs pertaining to the proper department within the company and the groups along with them.
-* Created and added all the Users(workers) into their respective OUs and groups. Understanding the why behind why these OUs, groups are needed and the structure behind them.
+* Created and standardized the structure of OUs pertaining to the proper department within the company and the groups along with them.
+* Created 15 user accounts added all them into their respective OUs and groups implementing RBAC and the principle of least privilege in mind. Understanding the why behind why these OUs, groups are needed and the structure behind them.
 
