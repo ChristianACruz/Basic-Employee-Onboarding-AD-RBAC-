@@ -1,7 +1,7 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-[Provide 3 to 5 sentences describing what was broken at Northstar Medical Group. Mention the MSP mismanagement, lack of structure, manual processes, and HIPAA risks that existed before your project.]
+Northstar Medical Group's MSP infrastructure was nonexistent. Users were made individually every time, users no longer needed had not been removed, permissions were not consistent, etc. NMG lacked efficient and standardized structure across the board going into their users, which made the process for on-boarding a lot longer than it needed to be. The risk for possible HIPAA violations were high, due to the inconsistencies and lack of proper information protection exposed during audits.
 
 ## Solution Overview
 [Provide 4 to 6 sentences describing what you built and how it solved the problem. Cover the new domain creation, the structural OU design, the security groups, the flat RBAC model, and how user provisioning was secured.]
@@ -26,6 +26,6 @@
 
 ## Key Accomplishments
 * Built NMG.com domain from scratch
-* [Add your second key accomplishment here]
-* [Add your third key accomplishment here]
+* Created OUs pertaining to the proper department within the company and the groups along with them.
+* Created and added all the Users(workers) into their respective OUs and groups. Understanding the why behind why these OUs, groups are needed and the structure behind them.
 
