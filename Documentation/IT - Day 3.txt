@@ -1,0 +1,78 @@
+Day 3
+
+- Total users created: 15
+- Finance users: dchen, kmills, rhayes, lpark
+- HR users: storres, jwhitfield, mgrant
+- IT users: mjohnson, ppatel, tbrooks, acoleman
+- Operations users: bfoster, jcooper, crivera, nross
+- Confirmed all users assigned to correct security groups
+- Date completed: 11/22/26
+
+
+
+Digital Identity - When you walk into Northstar's office building, you badge in at the front door. That badge says: "This is who I am. I'm allowed to be here." 
+That’s PHYSICAL identity.
+DIGITAL  identity works the same way.
+When you create a user account in Active Directory for someone at Northstar, you're creating their digital badge. You're saying: "This person exists on our network. This is who they are. This is what they're allowed to access."
+But here's what most people get wrong: that identity isn't just a username and password. 
+It's a collection of attributes. Or in video games we call this like Stats.
+Think of attributes as every field on a form that describes a person inside the system. And every single one of those fields matters.
+
+Here are the core attributes you'll work with:
+Display Name: The full name of the person as it appears in the system. Jane Smith. Marcus Johnson. Sounds simple. It's not as simple as it sounds.
+
+
+SAMAccountName: The actual login name. The username a person types when they log in. jsmith. mjohnson. This needs to be unique across the entire domain. No two users can share the same SAMAccountName. Ever.
+
+
+UserPrincipalName (UPN): Think of this as the email-style login. jsmith@NMG.com. This is increasingly important because modern systems, especially cloud platforms like Microsoft Entra ID, use the UPN as the primary identifier for a user.
+
+
+
+Department: Which department this person belongs to. Finance. HR. IT. Operations. Needs to be consistent across every user. Not "Finance" for one person and "finance dept" for another.
+
+
+Job Title: Their role. Finance Analyst. HR Manager. IT Administrator.
+
+
+Email Address: Their email. Obvious, but critical when you start connecting Active Directory to other systems.
+
+
+Manager: Who they report to. This attribute matters more than people expect. Some systems use manager relationships to automate access approval workflows.
+
+
+Account Enabled: Whether the account is active or disabled. When someone leaves the company, this is the first thing you touch.
+
+
+Group Memberships: What security groups this user belongs to. This is what drives their access to everything!
+
+
+When companies connect Active Directory to other systems, like a cloud identity provider, an HR platform, or an SSO solution, those systems sync user data by matching attributes.
+
+The systems MUST match the attributes. If not and a problem occurs like not being able to sign in or access something. That is a sync failure
+
+
+Every time someone logs into a computer at Northstar, the domain controller checks their identity. It asks: "Who is this person? What groups are they in? What are they allowed to do?" The answers to those questions determine everything that person can and cannot access on the network.
+That's the power of centralized identity. One user object. One set of attributes. Access controlled across every system.
+
+
+RBAC - Role-Based Access Control - The baseline of what accesses and permissions is needed given to an individual based off of their role/job title.
+
+RBAC became the industry standard because it solves three problems at once.
+First, CONSISTENCY. Every Finance Analyst gets the same access. Not Dave's version and Karen's version. The same version. Defined once. Applied everywhere.
+Second, SCALABILITY. When you hire the 50th Finance Analyst, you don't reconfigure anything. You assign them the Finance Analyst role and the system handles the rest. One action. Done.
+Third, AUDITABILITY. When a HIPAA auditor walks into Northstar and asks "what does a Finance Analyst have access to?", you can answer immediately, precisely, and with documentation to back it up.
+
+
+The Principle of Least Privilege - One of the most foundational ideas in cybersecurity. It says: every user should have access to exactly what they need to do their job, and nothing beyond that.
+	- Not a little extra just in case.
+	- Not access to adjacent systems because it's easier to set up that way.
+	- Exactly what they need
+	- Nothing more
+
+Why? Because every extra permission is a risk.
+
+
+
+
+
