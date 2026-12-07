@@ -1,0 +1,38 @@
+Day 2
+
+- Domain name: NMG.com
+- OUs created: Finance, HR, IT, Operations
+- Security groups created: Finance-Users, HR-Users, IT-Users, Operations-Users
+- Purpose of each OU: The purpose of OUs is to organize groups, users within them and delegate roles and accesses based off of those groups without having to manually add roles and permissions for each new user. For example, Finance would need access to invoices receipts, IT would need access to user info, security, and program installs, HR - Employee information (Address, DOB, etc.), Operations - Software programs that pertain to the floor, blueprint programs, database research.
+- Date Completed: 11-20-26
+
+
+
+OU - Organizational Unit: Where you put users and organize them by department. Ex. Finance OU, HR OU, Operations OU, IT OU, Marketing OU, Project Management OU, etc.
+Security Group - A container for users that determines access.
+
+The difference? - OU is where a user lives (their organizational location). The security group is what they're a member of (their access level).
+
+Why Companies Need This Structure
+Now, here's something important that you need to understand because you'll probably deal with this in your next job:
+Many companies, especially fast-growing ones, DON'T have proper role structures. They hire fast. They add users ad-hoc. Someone joins Finance, and the IT person manually gives them access to a few systems and applications. Someone joins Operations, and they manually configure their access. Nobody documents it. Nobody knows what access exists.
+Six months later, they have 50 Finance users with 10 different access levels. Operations users all have slightly different permissions. HR can't answer "who should have access to what?" because it was never standardized.
+That's chaos. And it's expensive to fix. 
+
+
+
+
+Questions for myself and to understand
+
+- Why would you put a user in the Finance OU instead of the HR OU?
+	A - If someone is hired under finance, the roles they would need access to should only pertain to what they need for their duties, like access to incoming invoices and receipts for them to log. There would be no need for them to have access to payroll information or employee information like HR would need because that is not a part of their job duties.
+
+- What happens when you add a user to the Finance-Users security group?
+	A - When someone is added to the Finance-Users security group, they should automatically have all the appropriate accesses needed for anyone under the Finance role to complete their daily job duties.
+
+- If you wanted Finance users to have access to a Finance shared drive, which group would you use to manage that access?
+	A - I would put them under Finance-Users
+
+- Why is it better to manage access through security groups instead of individually for each user?
+	A - It is better to put them in a security group instead of individually for each user because, 1. It's quicker and efficient. and 2. When they are put into the appropriate group they are given the baseline standard roles and permissions needed for them and everyone in the group to complete their job duties.
+
